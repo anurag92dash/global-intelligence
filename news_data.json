@@ -1,35 +1,63 @@
 {
-  "updated": "2026-12-19T12:51:53.077049+00:00",
-  "story_count": 79,
+  "updated": "2026-12-19T17:22:50.115695+00:00",
+  "story_count": 83,
   "source_count": 10,
   "stories": [
     {
-      "id": "2026-12-19-2b8be9bc",
-      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.During a meeting at his Mar-a-Lago estate with presiden",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "region": "NA",
-      "country": "South Korea",
+      "id": "2026-12-19-545ec4ca",
+      "headline": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "region": "MENA",
+      "country": "Lebanon",
       "category": "geopolitics",
       "date": "2026-12-19",
-      "time": "01:17",
+      "time": "15:45",
       "conflict_id": null,
-      "score": 56.0
+      "score": 55.4
     },
     {
-      "id": "2026-12-19-3f27021e",
-      "headline": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-      "summary": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-      "region": "NA",
-      "country": "South Korea",
+      "id": "2026-12-19-88c7463e",
+      "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "region": "EU",
+      "country": "Ukraine",
       "category": "geopolitics",
       "date": "2026-12-19",
-      "time": "11:00",
-      "conflict_id": null,
-      "score": 53.0
+      "time": "15:59",
+      "conflict_id": "ukraine-war",
+      "score": 55.0
+    },
+    {
+      "id": "2026-12-19-24c17c44",
+      "headline": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last monthValerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK.Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "region": "EU",
+      "country": "Ukraine",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "15:44",
+      "conflict_id": "ukraine-war",
+      "score": 52.0
+    },
+    {
+      "id": "2026-12-19-5617f437",
+      "headline": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+      "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+      "region": "MENA",
+      "country": "Israel",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "13:33",
+      "conflict_id": "israel-hamas",
+      "score": 51.4
     },
     {
       "id": "2026-12-19-23848982",
@@ -46,6 +74,20 @@
       "score": 49.0
     },
     {
+      "id": "2026-12-19-2b8be9bc",
+      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.During a meeting at his Mar-a-Lago estate with presiden",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "region": "NA",
+      "country": "South Korea",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "01:17",
+      "conflict_id": null,
+      "score": 48.0
+    },
+    {
       "id": "2026-12-19-21ebde75",
       "headline": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
       "summary": "Nepal&#039;s FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
@@ -60,6 +102,34 @@
       "score": 47.4
     },
     {
+      "id": "2026-12-19-3f27021e",
+      "headline": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+      "summary": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+      "region": "NA",
+      "country": "South Korea",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "conflict_id": null,
+      "score": 45.0
+    },
+    {
+      "id": "2026-12-19-756654a6",
+      "headline": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "region": "MENA",
+      "country": "Israel",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "15:11",
+      "conflict_id": "israel-hamas",
+      "score": 43.4
+    },
+    {
       "id": "2026-12-19-4961d42f",
       "headline": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
       "summary": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
@@ -69,7 +139,7 @@
       "country": "Congress",
       "category": "geopolitics",
       "date": "2026-12-19",
-      "time": "00:58",
+      "time": "17:14",
       "conflict_id": null,
       "score": 41.2
     },
@@ -86,34 +156,6 @@
       "time": "06:49",
       "conflict_id": null,
       "score": 40.0
-    },
-    {
-      "id": "2026-12-19-378eb792",
-      "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "region": "NA",
-      "country": "South Korea",
-      "category": "geopolitics",
-      "date": "2026-12-19",
-      "time": "08:55",
-      "conflict_id": null,
-      "score": 39.4
-    },
-    {
-      "id": "2026-12-19-b7f44a35",
-      "headline": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
-      "summary": "Senior Democrats say Trump administration waited until the holidays to push through nearly $7bn in weapons to Israel.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-      "region": "NA",
-      "country": "White House",
-      "category": "geopolitics",
-      "date": "2026-12-19",
-      "time": "07:49",
-      "conflict_id": null,
-      "score": 39.4
     },
     {
       "id": "2026-12-19-8a940b5f",
@@ -144,8 +186,8 @@
       "score": 37.0
     },
     {
-      "id": "2026-12-19-8be80954",
-      "headline": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "id": "2026-12-19-4e541844",
+      "headline": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
@@ -154,20 +196,6 @@
       "category": "geopolitics",
       "date": "2026-12-19",
       "time": "12:37",
-      "conflict_id": null,
-      "score": 35.0
-    },
-    {
-      "id": "2026-12-19-95b5fe8a",
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
-      "date": "2026-12-19",
-      "time": "05:13",
       "conflict_id": null,
       "score": 35.0
     },
@@ -200,6 +228,20 @@
       "score": 35.0
     },
     {
+      "id": "2026-12-19-309e3217",
+      "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "region": "NA",
+      "country": "Trump",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "conflict_id": null,
+      "score": 34.4
+    },
+    {
       "id": "2026-12-19-fcf35c53",
       "headline": "China pulls first screenings of ‘Dune: Part Three’",
       "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
@@ -214,16 +256,58 @@
       "score": 34.4
     },
     {
-      "id": "2026-12-19-08d9fe88",
-      "headline": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-      "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment. (Source: Bloomberg)",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+      "id": "2026-12-19-1b9bfcb0",
+      "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+      "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
       "region": "NA",
-      "country": "America",
+      "country": "Venezuela",
       "category": "business",
       "date": "2026-12-19",
-      "time": "00:12",
+      "time": "14:25",
+      "conflict_id": null,
+      "score": 34.4
+    },
+    {
+      "id": "2026-12-19-4f41d449",
+      "headline": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+      "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "region": "NA",
+      "country": null,
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "conflict_id": null,
+      "score": 34.1
+    },
+    {
+      "id": "2026-12-19-b02279c5",
+      "headline": "Luigi Mangione Sentenced to 35 Years in Prison",
+      "summary": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family and the upcoming state murder trial. Speaking with hosts David Gura and Christina Ruffini, Miller also examines New York City’s efforts to combat subway crime and the debate over police staffing and juvenile justice. (Source: Bloomb",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+      "region": "NA",
+      "country": null,
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "13:28",
+      "conflict_id": null,
+      "score": 34.1
+    },
+    {
+      "id": "2026-12-19-a6ff02ab",
+      "headline": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
+      "summary": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+      "region": "NA",
+      "country": null,
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "01:42",
       "conflict_id": null,
       "score": 34.1
     },
@@ -237,7 +321,7 @@
       "country": "Trump",
       "category": "politics",
       "date": "2026-12-19",
-      "time": "05:26",
+      "time": "16:58",
       "conflict_id": null,
       "score": 33.2
     },
@@ -270,6 +354,20 @@
       "score": 32.9
     },
     {
+      "id": "2026-12-19-5b6c957f",
+      "headline": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+      "region": "NA",
+      "country": null,
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "15:11",
+      "conflict_id": null,
+      "score": 31.4
+    },
+    {
       "id": "2026-12-19-caaab44b",
       "headline": "India’s food safety crisis: A growing threat to public health",
       "summary": "From toxic chemicals to unhygienic kitchens, 101 East investigates India&#039;s food safety crisis.",
@@ -280,20 +378,6 @@
       "category": "geopolitics",
       "date": "2026-12-19",
       "time": "11:00",
-      "conflict_id": null,
-      "score": 31.4
-    },
-    {
-      "id": "2026-12-19-cf606376",
-      "headline": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-      "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-      "region": "MENA",
-      "country": "Israel",
-      "category": "geopolitics",
-      "date": "2026-12-19",
-      "time": "10:35",
       "conflict_id": null,
       "score": 31.4
     },
@@ -326,6 +410,34 @@
       "score": 30.8
     },
     {
+      "id": "2026-12-19-627a4161",
+      "headline": "2027 will be the year of Kazakhstan-EU partnership, von der Leyen says",
+      "summary": "Two summits focusing on the Middle Corridor and a visit to Astana signal closer EU ties with Kazakhstan and Central Asia.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/19/2027-will-be-the-year-of-kazakhstan-eu-partnership-von-der-leyen-says",
+      "region": "EU",
+      "country": null,
+      "category": "politics",
+      "date": "2026-12-19",
+      "time": "14:16",
+      "conflict_id": null,
+      "score": 29.0
+    },
+    {
+      "id": "2026-12-19-8d251507",
+      "headline": "Global gambling industry nears $1 trillion as AI and online betting reshape the market",
+      "summary": "The global gambling market is set to exceed $1 trillion (€934bn) by the end of the decade. An increasing share of revenue will be generated by online gambling, and operators are looking for new customers in Latin America and Africa.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market",
+      "region": "NA",
+      "country": "Latin America",
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "06:03",
+      "conflict_id": null,
+      "score": 29.0
+    },
+    {
       "id": "2026-12-19-cfc717c1",
       "headline": "Be a Buffett of ideas",
       "summary": "Contempt for novelty is even more important in intellectual life than in investment",
@@ -340,16 +452,58 @@
       "score": 26.4
     },
     {
-      "id": "2026-12-19-a3c38be7",
-      "headline": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
-      "summary": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activities in the neighboring country.",
+      "id": "2026-12-19-329d5f7b",
+      "headline": "How Struggling Cities Become Investable Again",
+      "summary": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The George Kaiser Family Foundation, local government and private businesses have invested in everything from early childhood education and parks to talent attraction and industrial development. St. Louis, meanwhile, offers a tougher test of whether large public investments c",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
       "region": "NA",
       "country": null,
       "category": "business",
       "date": "2026-12-19",
-      "time": "09:53",
+      "time": "15:04",
+      "conflict_id": null,
+      "score": 26.1
+    },
+    {
+      "id": "2026-12-19-1274be8a",
+      "headline": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+      "summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+      "region": "NA",
+      "country": null,
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "conflict_id": null,
+      "score": 26.1
+    },
+    {
+      "id": "2026-12-19-710874aa",
+      "headline": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "summary": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+      "region": "MENA",
+      "country": "Iraq",
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "14:56",
+      "conflict_id": null,
+      "score": 26.1
+    },
+    {
+      "id": "2026-12-19-864496eb",
+      "headline": "Burnham Faces Questions Over Sweeping UK Reforms",
+      "summary": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing and devolve more powers to local governments. Speaking with hosts David Gura and Christina Ruffini, Hepker examines King Charles III’s rare intervention, the political hurdles facing constitutional reform and questions over how Burnham",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+      "region": "EU",
+      "country": "Britain",
+      "category": "politics",
+      "date": "2026-12-19",
+      "time": "13:50",
       "conflict_id": null,
       "score": 26.1
     },
@@ -382,20 +536,6 @@
       "score": 26.1
     },
     {
-      "id": "2026-12-19-f4882af3",
-      "headline": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
-      "summary": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal &amp; Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-      "region": "NA",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-19",
-      "time": "03:45",
-      "conflict_id": null,
-      "score": 26.1
-    },
-    {
       "id": "2026-12-19-42cbd43a",
       "headline": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
       "summary": "The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.",
@@ -408,6 +548,20 @@
       "time": "02:54",
       "conflict_id": null,
       "score": 25.2
+    },
+    {
+      "id": "2026-12-19-61ce1dc6",
+      "headline": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visasHundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil.Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a gener",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "region": "EU",
+      "country": "Australia",
+      "category": "politics",
+      "date": "2026-12-19",
+      "time": "14:00",
+      "conflict_id": null,
+      "score": 24.0
     },
     {
       "id": "2026-12-19-20c1ce37",
@@ -452,6 +606,20 @@
       "score": 23.4
     },
     {
+      "id": "2026-12-19-719cd037",
+      "headline": "Japanese companies issue record $160bn in foreign-currency bonds",
+      "summary": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+      "region": "APJ",
+      "country": "Japan",
+      "category": "business",
+      "date": "2026-12-19",
+      "time": "",
+      "conflict_id": null,
+      "score": 22.8
+    },
+    {
       "id": "2026-12-19-db71db94",
       "headline": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
       "summary": "",
@@ -480,20 +648,6 @@
       "score": 22.8
     },
     {
-      "id": "2026-12-19-ad68600c",
-      "headline": "From Brexit to Breturn? How Britain rediscovered Europe in 2026",
-      "summary": "Ten years after the Brexit referendum, British Prime Minister Andy Burnham has transformed the debate about the UK's relationship with Europe, acknowledging the damage caused by leaving the EU and opening the door to a possible return.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/19/from-brexit-to-breturn-how-britain-rediscovered-europe-in-2026",
-      "region": "EU",
-      "country": "Britain",
-      "category": "politics",
-      "date": "2026-12-19",
-      "time": "08:57",
-      "conflict_id": null,
-      "score": 21.0
-    },
-    {
       "id": "2026-12-19-a03cb3f4",
       "headline": "France passes 2027 budget after no-confidence motions fail",
       "summary": "In a statement, Lecornu said the latest budget had been passed \"in some of the most difficult conditions the Fifth Republic has ever known.\"",
@@ -504,20 +658,6 @@
       "category": "business",
       "date": "2026-12-19",
       "time": "08:35",
-      "conflict_id": null,
-      "score": 21.0
-    },
-    {
-      "id": "2026-12-19-acf7cf29",
-      "headline": "From polar jet streams to record heatwaves: These photos define Europe’s extreme weather in 2026",
-      "summary": "Record heat, Arctic blasts and simmering opposition to data centres dominated Europe’s environmental news in 2026.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/19/from-polar-jet-streams-to-record-heatwaves-these-photos-define-europes-extreme-weather-in-",
-      "region": "EU",
-      "country": "Europe",
-      "category": "politics",
-      "date": "2026-12-19",
-      "time": "06:02",
       "conflict_id": null,
       "score": 21.0
     },
@@ -548,20 +688,6 @@
       "time": "23:23",
       "conflict_id": null,
       "score": 48.9
-    },
-    {
-      "id": "2026-12-18-0bc333cf",
-      "headline": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-      "summary": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-      "region": "NA",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-18",
-      "time": "23:28",
-      "conflict_id": null,
-      "score": 42.1
     },
     {
       "id": "2026-12-18-17a3e0f7",
@@ -606,6 +732,20 @@
       "score": 40.0
     },
     {
+      "id": "2026-12-18-bb5897ee",
+      "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "region": "MENA",
+      "country": "Lebanon",
+      "category": "politics",
+      "date": "2026-12-18",
+      "time": "19:57",
+      "conflict_id": null,
+      "score": 35.0
+    },
+    {
       "id": "2026-12-18-9968b6a5",
       "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
       "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
@@ -618,34 +758,6 @@
       "time": "07:05",
       "conflict_id": null,
       "score": 35.0
-    },
-    {
-      "id": "2026-12-18-1b9bfcb0",
-      "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "region": "NA",
-      "country": "Venezuela",
-      "category": "business",
-      "date": "2026-12-18",
-      "time": "23:30",
-      "conflict_id": null,
-      "score": 34.4
-    },
-    {
-      "id": "2026-12-18-7f0757f2",
-      "headline": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-      "summary": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-      "region": "NA",
-      "country": "Venezuela",
-      "category": "politics",
-      "date": "2026-12-18",
-      "time": "22:42",
-      "conflict_id": null,
-      "score": 34.1
     },
     {
       "id": "2026-12-18-1d96cd20",
@@ -676,6 +788,20 @@
       "score": 33.2
     },
     {
+      "id": "2026-12-18-f17a3511",
+      "headline": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
+      "summary": "U.S. District Judge Sparkle Sooknanan on Friday prohibited the Trump administration from detaining immigrants at the Guantánamo Bay Naval Station in Cuba, saying the policy is unlawful, costly and fails to account for “obvious alternatives” in the United States.",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
+      "region": "NA",
+      "country": "United States",
+      "category": "politics",
+      "date": "2026-12-18",
+      "time": "22:30",
+      "conflict_id": null,
+      "score": 32.9
+    },
+    {
       "id": "2026-12-18-711c66fe",
       "headline": "German states appoint working group to examine possible AfD ban",
       "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right partyGermany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month.Twelve of the 16 federal states voted “yes” on Friday to the motion in which the",
@@ -690,20 +816,6 @@
       "score": 32.0
     },
     {
-      "id": "2026-12-18-bb5897ee",
-      "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "region": "MENA",
-      "country": "Lebanon",
-      "category": "politics",
-      "date": "2026-12-18",
-      "time": "19:57",
-      "conflict_id": null,
-      "score": 27.0
-    },
-    {
       "id": "2026-12-18-19ee4e2b",
       "headline": "How cyber hackers stole Australia’s Christmas",
       "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
@@ -716,48 +828,6 @@
       "time": "21:00",
       "conflict_id": null,
       "score": 26.4
-    },
-    {
-      "id": "2026-12-18-ab84b901",
-      "headline": "China Returns to Fiscal Austerity With Growth Goal in Reach",
-      "summary": "China cut budget expenditure again in November after providing a brief relief to the economy in the previous month, as policymakers likely held back resources for next year with growth on track to hit their 2026 target.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
-      "region": "NA",
-      "country": "China",
-      "category": "business",
-      "date": "2026-12-18",
-      "time": "10:39",
-      "conflict_id": null,
-      "score": 26.1
-    },
-    {
-      "id": "2026-12-18-98998e31",
-      "headline": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-      "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-      "region": "NA",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-18",
-      "time": "23:14",
-      "conflict_id": null,
-      "score": 26.1
-    },
-    {
-      "id": "2026-12-18-7223f80e",
-      "headline": "Fact check: What's real and what's fake in viral claims circulating after Spain's election?",
-      "summary": "Euronews Verify debunks viral false claims spread in the aftermath of Spain's election, exposing AI-generated videos, fabricated images and misleading social media posts.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/18/fact-check-whats-real-and-whats-fake-in-viral-claims-circulating-after-spains-election",
-      "region": "EU",
-      "country": "Spain",
-      "category": "politics",
-      "date": "2026-12-18",
-      "time": "17:35",
-      "conflict_id": null,
-      "score": 21.0
     },
     {
       "id": "2026-12-17-928d9511",
@@ -799,7 +869,7 @@
       "date": "2026-12-17",
       "time": "04:43",
       "conflict_id": null,
-      "score": 43.0
+      "score": 51.0
     },
     {
       "id": "2026-12-17-5d1aad55",
@@ -912,20 +982,6 @@
       "time": "15:02",
       "conflict_id": null,
       "score": 25.8
-    },
-    {
-      "id": "2026-12-16-20fe5cd2",
-      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
-      "date": "2026-12-16",
-      "time": "14:22",
-      "conflict_id": null,
-      "score": 35.0
     },
     {
       "id": "2026-12-16-4a0eef66",
@@ -1107,7 +1163,7 @@
       "date": "2026-12-12",
       "time": "12:44",
       "conflict_id": null,
-      "score": 51.0
+      "score": 59.0
     }
   ]
 }
