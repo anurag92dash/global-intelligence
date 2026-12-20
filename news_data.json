@@ -1,22 +1,8 @@
 {
-  "updated": "2026-12-20T17:51:31.351014+00:00",
-  "story_count": 80,
+  "updated": "2026-12-20T20:49:43.780258+00:00",
+  "story_count": 78,
   "source_count": 10,
   "stories": [
-    {
-      "id": "2026-12-20-45156f08",
-      "headline": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
-      "summary": "The Crimean Bridge also came under attack on Friday. Ukrainian President Volodymyr Zelenskyy said on Sunday that four people had been killed and 65 had been injured in Russian strikes on Ukraine over the last 24 hours.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
-      "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
-      "date": "2026-12-20",
-      "time": "09:30",
-      "conflict_id": "ukraine-war",
-      "score": 73.0
-    },
     {
       "id": "2026-12-20-b5de23da",
       "headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
@@ -30,6 +16,20 @@
       "time": "15:28",
       "conflict_id": "ukraine-war",
       "score": 68.0
+    },
+    {
+      "id": "2026-12-20-45156f08",
+      "headline": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
+      "summary": "The Crimean Bridge also came under attack on Friday. Ukrainian President Volodymyr Zelenskyy said on Sunday that four people had been killed and 65 had been injured in Russian strikes on Ukraine over the last 24 hours.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+      "region": "EU",
+      "country": "Ukraine",
+      "category": "geopolitics",
+      "date": "2026-12-20",
+      "time": "09:30",
+      "conflict_id": "ukraine-war",
+      "score": 65.0
     },
     {
       "id": "2026-12-20-e29bad65",
@@ -46,30 +46,30 @@
       "score": 55.4
     },
     {
-      "id": "2026-12-20-e0df0ce0",
-      "headline": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-      "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
+      "id": "2026-12-20-a612cf84",
+      "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "region": "MENA",
+      "country": "Israel",
+      "category": "politics",
       "date": "2026-12-20",
-      "time": "13:05",
-      "conflict_id": "ukraine-war",
-      "score": 51.4
+      "time": "11:14",
+      "conflict_id": null,
+      "score": 51.0
     },
     {
-      "id": "2026-12-20-47731b0d",
-      "headline": "US intelligence points to Russia in deadly Serbian blast",
-      "summary": "Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election",
+      "id": "2026-12-20-3a0e0cdf",
+      "headline": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-      "region": "NA",
-      "country": null,
+      "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+      "region": "MENA",
+      "country": "Iran",
       "category": "geopolitics",
       "date": "2026-12-20",
-      "time": "12:38",
+      "time": "19:36",
       "conflict_id": null,
       "score": 50.4
     },
@@ -100,6 +100,20 @@
       "time": "05:00",
       "conflict_id": "ukraine-war",
       "score": 46.4
+    },
+    {
+      "id": "2026-12-20-be889a83",
+      "headline": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "region": "EU",
+      "country": "France",
+      "category": "geopolitics",
+      "date": "2026-12-20",
+      "time": "18:37",
+      "conflict_id": "israel-hamas",
+      "score": 43.4
     },
     {
       "id": "2026-12-20-921b5e13",
@@ -144,20 +158,6 @@
       "score": 43.0
     },
     {
-      "id": "2026-12-20-a612cf84",
-      "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "region": "MENA",
-      "country": "Israel",
-      "category": "politics",
-      "date": "2026-12-20",
-      "time": "11:14",
-      "conflict_id": null,
-      "score": 43.0
-    },
-    {
       "id": "2026-12-20-339fd6e8",
       "headline": "Serbia seeks international help to investigate factory explosion",
       "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
@@ -174,16 +174,30 @@
     {
       "id": "2026-12-20-546913a0",
       "headline": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "region": "NA",
-      "country": "America",
-      "category": "politics",
+      "region": "MENA",
+      "country": "Iran",
+      "category": "geopolitics",
       "date": "2026-12-20",
       "time": "15:29",
       "conflict_id": null,
       "score": 43.0
+    },
+    {
+      "id": "2026-12-20-47731b0d",
+      "headline": "US intelligence points to Russia in deadly Serbian blast",
+      "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of  presidential elections on December 27",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+      "region": "NA",
+      "country": null,
+      "category": "geopolitics",
+      "date": "2026-12-20",
+      "time": "18:28",
+      "conflict_id": null,
+      "score": 42.4
     },
     {
       "id": "2026-12-20-1cc3de00",
@@ -209,7 +223,7 @@
       "country": null,
       "category": "politics",
       "date": "2026-12-20",
-      "time": "17:28",
+      "time": "20:14",
       "conflict_id": null,
       "score": 41.2
     },
@@ -237,7 +251,7 @@
       "country": "Pentagon",
       "category": "politics",
       "date": "2026-12-20",
-      "time": "16:39",
+      "time": "18:38",
       "conflict_id": null,
       "score": 40.9
     },
@@ -268,6 +282,34 @@
       "time": "07:53",
       "conflict_id": null,
       "score": 37.0
+    },
+    {
+      "id": "2026-12-20-b998e3df",
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "region": "EU",
+      "country": null,
+      "category": "politics",
+      "date": "2026-12-20",
+      "time": "17:57",
+      "conflict_id": null,
+      "score": 35.0
+    },
+    {
+      "id": "2026-12-20-c8be3ea9",
+      "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "region": "EU",
+      "country": null,
+      "category": "politics",
+      "date": "2026-12-20",
+      "time": "16:23",
+      "conflict_id": null,
+      "score": 35.0
     },
     {
       "id": "2026-12-20-8eb90da5",
@@ -340,6 +382,20 @@
       "score": 34.1
     },
     {
+      "id": "2026-12-20-fd8e6eee",
+      "headline": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
+      "summary": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
+      "region": "NA",
+      "country": "Trump",
+      "category": "politics",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "conflict_id": null,
+      "score": 33.2
+    },
+    {
       "id": "2026-12-20-39af6da2",
       "headline": "Senators Ban Sexual Relationships With Their Employees",
       "summary": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
@@ -396,16 +452,16 @@
       "score": 32.9
     },
     {
-      "id": "2026-12-20-67834145",
-      "headline": "Fourth baby dies from severe cold in Gaza",
-      "summary": "NGOs warn that Israel&#039;s obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "id": "2026-12-20-e1720c34",
+      "headline": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
       "region": "MENA",
       "country": "Israel",
-      "category": "geopolitics",
+      "category": "politics",
       "date": "2026-12-20",
-      "time": "16:02",
+      "time": "18:25",
       "conflict_id": null,
       "score": 31.4
     },
@@ -438,6 +494,20 @@
       "score": 30.8
     },
     {
+      "id": "2026-12-20-e5ba6e4f",
+      "headline": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+      "summary": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+      "region": "EU",
+      "country": null,
+      "category": "politics",
+      "date": "2026-12-20",
+      "time": "19:08",
+      "conflict_id": null,
+      "score": 29.0
+    },
+    {
       "id": "2026-12-20-1b44d02e",
       "headline": "Australia's home affairs department hit by cyberattack",
       "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
@@ -450,20 +520,6 @@
       "time": "10:56",
       "conflict_id": null,
       "score": 29.0
-    },
-    {
-      "id": "2026-12-20-b998e3df",
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": null,
-      "category": "politics",
-      "date": "2026-12-20",
-      "time": "15:59",
-      "conflict_id": null,
-      "score": 27.0
     },
     {
       "id": "2026-12-20-2fb49199",
@@ -480,20 +536,6 @@
       "score": 27.0
     },
     {
-      "id": "2026-12-20-c8be3ea9",
-      "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": null,
-      "category": "politics",
-      "date": "2026-12-20",
-      "time": "16:23",
-      "conflict_id": null,
-      "score": 27.0
-    },
-    {
       "id": "2026-12-20-648b8ebf",
       "headline": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
@@ -506,6 +548,20 @@
       "time": "00:16",
       "conflict_id": null,
       "score": 27.0
+    },
+    {
+      "id": "2026-12-20-3eed19d9",
+      "headline": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+      "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+      "region": "EU",
+      "country": null,
+      "category": "business",
+      "date": "2026-12-20",
+      "time": "20:30",
+      "conflict_id": null,
+      "score": 26.4
     },
     {
       "id": "2026-12-20-e6b89c36",
@@ -564,20 +620,6 @@
       "score": 26.1
     },
     {
-      "id": "2026-12-20-8a551959",
-      "headline": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-      "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-      "region": "APJ",
-      "country": "Hong Kong",
-      "category": "geopolitics",
-      "date": "2026-12-20",
-      "time": "01:00",
-      "conflict_id": null,
-      "score": 26.1
-    },
-    {
       "id": "2026-12-20-63291c75",
       "headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continuesGet our breaking news email, free app or daily news podcastThe home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected.The government department, which is responsible for cyber and critical in",
@@ -587,37 +629,9 @@
       "country": "Australia",
       "category": "politics",
       "date": "2026-12-20",
-      "time": "05:14",
+      "time": "19:07",
       "conflict_id": null,
       "score": 24.0
-    },
-    {
-      "id": "2026-12-20-e0ddd36a",
-      "headline": "India cricket board says funds recovered after bank cyberattack",
-      "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-      "region": "SA",
-      "country": "India",
-      "category": "business",
-      "date": "2026-12-20",
-      "time": "13:01",
-      "conflict_id": null,
-      "score": 23.4
-    },
-    {
-      "id": "2026-12-20-b6e428ee",
-      "headline": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "summary": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-      "region": "MENA",
-      "country": "Lebanon",
-      "category": "politics",
-      "date": "2026-12-20",
-      "time": "11:22",
-      "conflict_id": null,
-      "score": 23.4
     },
     {
       "id": "2026-12-20-9d859ad6",
@@ -662,14 +676,14 @@
       "score": 22.8
     },
     {
-      "id": "2026-12-20-db71db94",
-      "headline": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+      "id": "2026-12-20-009d75c9",
+      "headline": "Kashmir's iconic chinar trees threatened by development boom",
       "summary": "",
       "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+      "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom",
       "region": "APJ",
-      "country": "Japan",
-      "category": "business",
+      "country": "China",
+      "category": "geopolitics",
       "date": "2026-12-20",
       "time": "",
       "conflict_id": null,
@@ -686,20 +700,6 @@
       "category": "business",
       "date": "2026-12-20",
       "time": "11:51",
-      "conflict_id": null,
-      "score": 21.0
-    },
-    {
-      "id": "2026-12-20-9a5581af",
-      "headline": "New Year’s Eve 2026: 10 of the best places to celebrate in Europe",
-      "summary": "From spectacular fireworks displays to traditional festivities, discover some of Europe’s most memorable New Year’s Eve celebrations.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/20/new-years-eve-2026-10-of-the-best-places-to-celebrate-in-europe",
-      "region": "EU",
-      "country": "Europe",
-      "category": "business",
-      "date": "2026-12-20",
-      "time": "06:00",
       "conflict_id": null,
       "score": 21.0
     },
@@ -732,20 +732,6 @@
       "score": 60.0
     },
     {
-      "id": "2026-12-19-2b8be9bc",
-      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.During a meeting at his Mar-a-Lago estate with presiden",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "region": "NA",
-      "country": "South Korea",
-      "category": "geopolitics",
-      "date": "2026-12-19",
-      "time": "01:17",
-      "conflict_id": null,
-      "score": 56.0
-    },
-    {
       "id": "2026-12-19-24c17c44",
       "headline": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
       "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last monthValerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK.Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy. Continue reading...",
@@ -758,6 +744,20 @@
       "time": "15:44",
       "conflict_id": "ukraine-war",
       "score": 52.0
+    },
+    {
+      "id": "2026-12-19-2b8be9bc",
+      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.During a meeting at his Mar-a-Lago estate with presiden",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "region": "NA",
+      "country": "South Korea",
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "01:17",
+      "conflict_id": null,
+      "score": 48.0
     },
     {
       "id": "2026-12-19-69f5b8c7",
@@ -786,6 +786,20 @@
       "time": "03:10",
       "conflict_id": null,
       "score": 35.0
+    },
+    {
+      "id": "2026-12-19-2caa2d83",
+      "headline": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
+      "summary": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html",
+      "region": "NA",
+      "country": null,
+      "category": "geopolitics",
+      "date": "2026-12-19",
+      "time": "18:57",
+      "conflict_id": null,
+      "score": 33.2
     },
     {
       "id": "2026-12-19-47ff3354",
@@ -828,20 +842,6 @@
       "time": "02:02",
       "conflict_id": "israel-hamas",
       "score": 55.0
-    },
-    {
-      "id": "2026-12-18-a97cbe19",
-      "headline": "Trump says he will meet with North Korean leader Kim Jong Un in 2027",
-      "summary": "The president has long professed his “love” for the nuclear-armed North Korean dictator. But the two haven’t met in years.",
-      "source": "Washington Post",
-      "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/",
-      "region": "NA",
-      "country": "North Korea",
-      "category": "geopolitics",
-      "date": "2026-12-18",
-      "time": "23:23",
-      "conflict_id": null,
-      "score": 40.9
     },
     {
       "id": "2026-12-18-ddeb886c",
@@ -900,20 +900,6 @@
       "score": 35.0
     },
     {
-      "id": "2026-12-17-2e14ee0e",
-      "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "region": "MENA",
-      "country": "Israel",
-      "category": "geopolitics",
-      "date": "2026-12-17",
-      "time": "04:43",
-      "conflict_id": null,
-      "score": 35.0
-    },
-    {
       "id": "2026-12-17-13e582de",
       "headline": "Philippines' Sara Duterte has been impeached - what happens next?",
       "summary": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
@@ -926,20 +912,6 @@
       "time": "12:42",
       "conflict_id": null,
       "score": 35.0
-    },
-    {
-      "id": "2026-12-17-eb0d4a77",
-      "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": "Spain",
-      "category": "politics",
-      "date": "2026-12-17",
-      "time": "22:13",
-      "conflict_id": null,
-      "score": 27.0
     },
     {
       "id": "2026-12-17-cb9060e6",
