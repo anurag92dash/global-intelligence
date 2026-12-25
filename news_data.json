@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T12:43:25.058800+00:00",
-  "story_count": 87,
+  "updated": "2026-12-25T19:00:48.034955+00:00",
+  "story_count": 85,
   "source_count": 9,
   "stories": [
     {
@@ -15,35 +15,49 @@
       "date": "2026-12-25",
       "time": "11:58",
       "conflict_id": "ukraine-war",
-      "score": 76.0
+      "score": 68.0
     },
     {
-      "id": "2026-12-25-23f38597",
-      "headline": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-      "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
-      "date": "2026-12-25",
-      "time": "07:26",
-      "conflict_id": "ukraine-war",
-      "score": 67.4
-    },
-    {
-      "id": "2026-12-25-c45c1b8f",
-      "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "id": "2026-12-25-8ba8f956",
+      "headline": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": "Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "region": "NA",
+      "country": "Trump",
       "category": "geopolitics",
       "date": "2026-12-25",
-      "time": "12:09",
+      "time": "14:01",
       "conflict_id": null,
       "score": 59.0
+    },
+    {
+      "id": "2026-12-25-50fa4f9a",
+      "headline": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "region": "NA",
+      "country": "Beijing",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "18:18",
+      "conflict_id": null,
+      "score": 58.4
+    },
+    {
+      "id": "2026-12-25-904034a1",
+      "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+      "region": "APJ",
+      "country": "Beijing",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "15:02",
+      "conflict_id": null,
+      "score": 55.4
     },
     {
       "id": "2026-12-25-4ee8ced5",
@@ -60,6 +74,20 @@
       "score": 52.0
     },
     {
+      "id": "2026-12-25-a536f110",
+      "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "region": "EU",
+      "country": "Ukraine",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "13:23",
+      "conflict_id": "ukraine-war",
+      "score": 51.4
+    },
+    {
       "id": "2026-12-25-b27f78c6",
       "headline": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
       "summary": "Sudan&#039;s army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
@@ -74,6 +102,20 @@
       "score": 51.4
     },
     {
+      "id": "2026-12-25-345f3518",
+      "headline": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "summary": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "region": "APJ",
+      "country": "China",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "15:49",
+      "conflict_id": null,
+      "score": 50.2
+    },
+    {
       "id": "2026-12-25-2efc2f1e",
       "headline": "Trump set to sign bill seeking AI chip curbs on China: What we know",
       "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
@@ -86,6 +128,34 @@
       "time": "08:54",
       "conflict_id": null,
       "score": 48.4
+    },
+    {
+      "id": "2026-12-25-a4503ead",
+      "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message.Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine, where he said the civilian victims of Russia’s war o",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "region": "EU",
+      "country": "Ukraine",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "14:57",
+      "conflict_id": null,
+      "score": 48.0
+    },
+    {
+      "id": "2026-12-25-2c204541",
+      "headline": "Trump says he will sign bill curbing China's access to US AI chips",
+      "summary": "The bill also stops US allies such as the Netherlands from selling advanced chipmaking equipment to China. Beijing has threatened countermeasures.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+      "region": "NA",
+      "country": "Netherlands",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "15:56",
+      "conflict_id": null,
+      "score": 46.0
     },
     {
       "id": "2026-12-25-3b0c2b01",
@@ -116,16 +186,30 @@
       "score": 43.4
     },
     {
-      "id": "2026-12-25-2e80bafe",
-      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "region": "NA",
-      "country": "Canada",
+      "id": "2026-12-25-d0cfcf00",
+      "headline": "Japan approves a record €77.3 billion defence budget",
+      "summary": "China’s growing military activity near southwestern Japan and in the Pacific has alarmed Japanese defence officials and prompted calls to step up defence.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+      "region": "APJ",
+      "country": "China",
       "category": "geopolitics",
       "date": "2026-12-25",
-      "time": "01:21",
+      "time": "16:29",
+      "conflict_id": null,
+      "score": 37.0
+    },
+    {
+      "id": "2026-12-25-0dc2511d",
+      "headline": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "region": "NA",
+      "country": "Trump",
+      "category": "geopolitics",
+      "date": "2026-12-25",
+      "time": "14:55",
       "conflict_id": null,
       "score": 35.0
     },
@@ -172,18 +256,18 @@
       "score": 31.4
     },
     {
-      "id": "2026-12-25-56cb1f2e",
-      "headline": "Moment building collapses in Egypt’s Assiut governorate",
-      "summary": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-      "region": "MENA",
-      "country": "Egypt",
+      "id": "2026-12-25-c2e3ea8a",
+      "headline": "Japan greenlights draft budget with record spending hikes",
+      "summary": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+      "region": "APJ",
+      "country": "Japan",
       "category": "business",
       "date": "2026-12-25",
-      "time": "06:17",
+      "time": "",
       "conflict_id": null,
-      "score": 31.4
+      "score": 30.8
     },
     {
       "id": "2026-12-25-034181bf",
@@ -200,16 +284,16 @@
       "score": 30.8
     },
     {
-      "id": "2026-12-25-7580dece",
-      "headline": "Wine investors toast gains after three years in the red",
-      "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+      "id": "2026-12-25-1e712e09",
+      "headline": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+      "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-      "region": "EU",
+      "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "region": "NA",
       "country": null,
       "category": "business",
       "date": "2026-12-25",
-      "time": "05:00",
+      "time": "14:00",
       "conflict_id": null,
       "score": 26.4
     },
@@ -224,6 +308,20 @@
       "category": "business",
       "date": "2026-12-25",
       "time": "11:00",
+      "conflict_id": null,
+      "score": 26.4
+    },
+    {
+      "id": "2026-12-25-7580dece",
+      "headline": "Wine investors toast gains after three years in the red",
+      "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+      "region": "EU",
+      "country": null,
+      "category": "business",
+      "date": "2026-12-25",
+      "time": "05:00",
       "conflict_id": null,
       "score": 26.4
     },
@@ -312,6 +410,20 @@
       "score": 26.1
     },
     {
+      "id": "2026-12-25-b9704f44",
+      "headline": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "region": "NA",
+      "country": "Washington",
+      "category": "politics",
+      "date": "2026-12-25",
+      "time": "18:05",
+      "conflict_id": null,
+      "score": 25.2
+    },
+    {
       "id": "2026-12-25-1e0b217c",
       "headline": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
       "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.It was first sighted in 2019 in what is now Giant Panda natio",
@@ -322,6 +434,20 @@
       "category": "geopolitics",
       "date": "2026-12-25",
       "time": "05:00",
+      "conflict_id": null,
+      "score": 24.0
+    },
+    {
+      "id": "2026-12-25-1d335909",
+      "headline": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email, free app or daily news podcastAustralia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated by cyber-attacks fuelled by AI suggests there will be much more to be done in 2027.After much fanfare a",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "region": "APJ",
+      "country": "Australia",
+      "category": "politics",
+      "date": "2026-12-25",
+      "time": "14:00",
       "conflict_id": null,
       "score": 24.0
     },
@@ -338,6 +464,20 @@
       "time": "08:00",
       "conflict_id": null,
       "score": 24.0
+    },
+    {
+      "id": "2026-12-25-48618697",
+      "headline": "How is Iran exporting oil despite the US naval blockade?",
+      "summary": "US asserts naval blockade halts Iran&#039;s crude exports, while Tehran explores unofficial routes and diversifies exports.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "region": "MENA",
+      "country": "Tehran",
+      "category": "business",
+      "date": "2026-12-25",
+      "time": "18:18",
+      "conflict_id": null,
+      "score": 23.4
     },
     {
       "id": "2026-12-25-c38b8e29",
@@ -368,60 +508,32 @@
       "score": 23.4
     },
     {
-      "id": "2026-12-25-4451b302",
-      "headline": "In Argentina and beyond, IMF surcharges are undermining democracy",
-      "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-      "region": "SA",
-      "country": "Argentina",
-      "category": "business",
-      "date": "2026-12-25",
-      "time": "08:15",
-      "conflict_id": null,
-      "score": 23.4
-    },
-    {
-      "id": "2026-12-25-165b089e",
-      "headline": "Christmas is becoming a luxury for too many Africans",
-      "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-      "region": "EU",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-25",
-      "time": "08:06",
-      "conflict_id": null,
-      "score": 23.4
-    },
-    {
-      "id": "2026-12-25-c7e836b0",
-      "headline": "Japan boosts five-year spending on US troops to record $10.25bn",
-      "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "id": "2026-12-25-761c87ef",
+      "headline": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+      "summary": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
       "region": "APJ",
       "country": "Japan",
-      "category": "geopolitics",
+      "category": "business",
       "date": "2026-12-25",
-      "time": "07:47",
+      "time": "",
       "conflict_id": null,
-      "score": 23.4
+      "score": 22.8
     },
     {
-      "id": "2026-12-25-9535ff6a",
-      "headline": "Iraq’s prime minister says army to be deployed across country",
-      "summary": "Al-Zaidi gov&#039;t working to bring all weapons under state control within six months amid efforts to uphold rule of law.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-      "region": "MENA",
-      "country": "Iraq",
-      "category": "politics",
+      "id": "2026-12-25-b6055cf6",
+      "headline": "Japan automakers log record China investment deficit as sales drop",
+      "summary": "",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+      "region": "APJ",
+      "country": "China",
+      "category": "business",
       "date": "2026-12-25",
-      "time": "06:40",
+      "time": "",
       "conflict_id": null,
-      "score": 23.4
+      "score": 22.8
     },
     {
       "id": "2026-12-25-036e7ace",
@@ -446,20 +558,6 @@
       "region": "APJ",
       "country": null,
       "category": "politics",
-      "date": "2026-12-25",
-      "time": "",
-      "conflict_id": null,
-      "score": 22.8
-    },
-    {
-      "id": "2026-12-25-089f4157",
-      "headline": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
-      "summary": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn",
-      "region": "APJ",
-      "country": "China",
-      "category": "geopolitics",
       "date": "2026-12-25",
       "time": "",
       "conflict_id": null,
@@ -494,20 +592,6 @@
       "score": 22.8
     },
     {
-      "id": "2026-12-25-deba9cc0",
-      "headline": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
-      "summary": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china",
-      "region": "APJ",
-      "country": "China",
-      "category": "geopolitics",
-      "date": "2026-12-25",
-      "time": "",
-      "conflict_id": null,
-      "score": 22.8
-    },
-    {
       "id": "2026-12-25-5a65cce6",
       "headline": "Chinese, Western firms eye East Timor gas field, oil minister says",
       "summary": "",
@@ -522,60 +606,46 @@
       "score": 22.8
     },
     {
-      "id": "2026-12-25-47bfd8f4",
-      "headline": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
-      "summary": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up",
-      "region": "APJ",
-      "country": "Japan",
-      "category": "business",
-      "date": "2026-12-25",
-      "time": "",
-      "conflict_id": null,
-      "score": 22.8
-    },
-    {
-      "id": "2026-12-25-89b34fdd",
-      "headline": "Mizuho Securities to expand access for US-listed stocks in Japan",
-      "summary": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan",
-      "region": "APJ",
-      "country": "Japan",
-      "category": "business",
-      "date": "2026-12-25",
-      "time": "",
-      "conflict_id": null,
-      "score": 22.8
-    },
-    {
-      "id": "2026-12-25-f464ba8c",
-      "headline": "Norad’s Santa tracker follows Father Christmas delivering billions of gifts",
-      "summary": "NORAD’s Christmas tradition continues as volunteers in Colorado track Santa’s global journey, logging billions of gifts delivered in real time.",
+      "id": "2026-12-25-18d004c5",
+      "headline": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
+      "summary": "President Shavkat Mirziyoyev used Javokhir Sindarov's world chess title to highlight the achievements of a new generation of Uzbeks and the importance of education.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/25/norads-santa-tracker-follows-father-christmas-delivering-billions-of-gifts",
+      "url": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
       "region": "EU",
       "country": null,
       "category": "politics",
       "date": "2026-12-25",
-      "time": "08:05",
+      "time": "14:42",
       "conflict_id": null,
       "score": 21.0
     },
     {
-      "id": "2026-12-24-d7f50287",
-      "headline": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from dronesZelenskyy calls for two-week Christmas ceasefireUkraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war.Writing on Telegram, the SBU said “251 bodies of the fallen defe",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "id": "2026-12-25-5c7cc83a",
+      "headline": "Merlin Theatre hosts Hungary's largest Christmas food distribution",
+      "summary": "In Budapest, Krishna devotees serve Christmas meals to 3,000 people in three days. Alongside the homeless, pensioners, unemployed and large families now also queue; a hot meal at Christmas is a huge help for them.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/25/merlin-theatre-hosts-hungarys-largest-christmas-food-distribution",
       "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
-      "date": "2026-12-24",
-      "time": "14:06",
-      "conflict_id": "ukraine-war",
-      "score": 93.0
+      "country": "Hungary",
+      "category": "politics",
+      "date": "2026-12-25",
+      "time": "13:32",
+      "conflict_id": null,
+      "score": 21.0
+    },
+    {
+      "id": "2026-12-25-ec1cb578",
+      "headline": "Expensive homes in Europe: Which cities will see prices rise or fall in 2027?",
+      "summary": "Prices of the most expensive homes in Europe are set for modest growth next year, but the picture changes city by city. Taxes, borrowing costs and wealthy buyers on the move are reshaping the market.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/25/expensive-homes-in-europe-which-cities-will-see-prices-rise-or-fall-in-2027",
+      "region": "EU",
+      "country": "Europe",
+      "category": "business",
+      "date": "2026-12-25",
+      "time": "11:00",
+      "conflict_id": null,
+      "score": 21.0
     },
     {
       "id": "2026-12-24-4c6a60ba",
@@ -589,7 +659,7 @@
       "date": "2026-12-24",
       "time": "23:34",
       "conflict_id": null,
-      "score": 57.2
+      "score": 58.2
     },
     {
       "id": "2026-12-24-3486cb14",
@@ -631,7 +701,7 @@
       "date": "2026-12-24",
       "time": "03:02",
       "conflict_id": null,
-      "score": 50.1
+      "score": 51.1
     },
     {
       "id": "2026-12-24-f31740f4",
@@ -645,7 +715,7 @@
       "date": "2026-12-24",
       "time": "23:57",
       "conflict_id": null,
-      "score": 48.9
+      "score": 49.9
     },
     {
       "id": "2026-12-24-0827e6ec",
@@ -674,20 +744,6 @@
       "time": "16:58",
       "conflict_id": null,
       "score": 43.0
-    },
-    {
-      "id": "2026-12-24-59406bd7",
-      "headline": "Trump set to impose export controls on AI chips to China",
-      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-      "region": "NA",
-      "country": "Trump",
-      "category": "politics",
-      "date": "2026-12-24",
-      "time": "22:09",
-      "conflict_id": null,
-      "score": 42.4
     },
     {
       "id": "2026-12-24-5e2aef1b",
@@ -732,20 +788,6 @@
       "score": 35.0
     },
     {
-      "id": "2026-12-24-0dc2511d",
-      "headline": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "region": "NA",
-      "country": "Trump",
-      "category": "geopolitics",
-      "date": "2026-12-24",
-      "time": "21:56",
-      "conflict_id": null,
-      "score": 35.0
-    },
-    {
       "id": "2026-12-24-80a347aa",
       "headline": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
       "summary": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
@@ -774,6 +816,20 @@
       "score": 33.2
     },
     {
+      "id": "2026-12-24-978b3465",
+      "headline": "Judge throws out challenge to Trump’s planned presidential library in Miami",
+      "summary": "The ruling, a win for the president, did not address whether a land transfer to his library foundation was legal.",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/",
+      "region": "NA",
+      "country": "Trump",
+      "category": "politics",
+      "date": "2026-12-24",
+      "time": "03:40",
+      "conflict_id": null,
+      "score": 32.9
+    },
+    {
       "id": "2026-12-24-3f74c3f1",
       "headline": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
@@ -798,20 +854,6 @@
       "category": "business",
       "date": "2026-12-24",
       "time": "10:31",
-      "conflict_id": null,
-      "score": 26.1
-    },
-    {
-      "id": "2026-12-24-a810276e",
-      "headline": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-      "summary": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-      "region": "NA",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-24",
-      "time": "18:14",
       "conflict_id": null,
       "score": 26.1
     },
@@ -886,20 +928,6 @@
       "score": 24.0
     },
     {
-      "id": "2026-12-24-313ac20d",
-      "headline": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satireGet our breaking news email, free app or daily news podcastA Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia.The latest edition of the long-running Grand Theft Auto",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-      "region": "APJ",
-      "country": "Australia",
-      "category": "business",
-      "date": "2026-12-24",
-      "time": "14:00",
-      "conflict_id": null,
-      "score": 24.0
-    },
-    {
       "id": "2026-12-23-150c3462",
       "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency sai",
@@ -911,21 +939,7 @@
       "date": "2026-12-23",
       "time": "17:14",
       "conflict_id": null,
-      "score": 40.0
-    },
-    {
-      "id": "2026-12-23-7371fb8c",
-      "headline": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
-      "summary": "A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
-      "region": "NA",
-      "country": "Washington",
-      "category": "politics",
-      "date": "2026-12-23",
-      "time": "22:11",
-      "conflict_id": null,
-      "score": 33.2
+      "score": 49.0
     },
     {
       "id": "2026-12-23-9b013677",
@@ -998,20 +1012,6 @@
       "score": 26.1
     },
     {
-      "id": "2026-12-23-c2e6a078",
-      "headline": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
-      "summary": "The S&amp;P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-      "region": "NA",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-23",
-      "time": "22:23",
-      "conflict_id": null,
-      "score": 26.1
-    },
-    {
       "id": "2026-12-23-0ced2a23",
       "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
       "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security lawCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health",
@@ -1052,34 +1052,6 @@
       "time": "20:04",
       "conflict_id": "ukraine-war",
       "score": 55.0
-    },
-    {
-      "id": "2026-12-22-216edc25",
-      "headline": "Source of Mers virus cases in China remains unexplained",
-      "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-      "region": "NA",
-      "country": "China",
-      "category": "geopolitics",
-      "date": "2026-12-22",
-      "time": "18:28",
-      "conflict_id": null,
-      "score": 35.0
-    },
-    {
-      "id": "2026-12-22-dec94a1b",
-      "headline": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-      "region": "NA",
-      "country": "Senate",
-      "category": "geopolitics",
-      "date": "2026-12-22",
-      "time": "14:06",
-      "conflict_id": null,
-      "score": 35.0
     },
     {
       "id": "2026-12-22-a125b0e2",
@@ -1219,7 +1191,7 @@
       "date": "2026-12-19",
       "time": "03:10",
       "conflict_id": null,
-      "score": 35.0
+      "score": 43.0
     }
   ]
 }
