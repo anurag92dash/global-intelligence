@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-26T15:56:51.040990+00:00",
-  "story_count": 85,
+  "updated": "2026-12-26T19:49:23.363424+00:00",
+  "story_count": 83,
   "source_count": 9,
   "stories": [
+    {
+      "id": "2026-12-26-aee90bb5",
+      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "region": "EU",
+      "country": null,
+      "category": "geopolitics",
+      "date": "2026-12-26",
+      "time": "13:05",
+      "conflict_id": "ukraine-war",
+      "score": 71.0
+    },
     {
       "id": "2026-12-26-1b14d7c0",
       "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
@@ -15,21 +29,7 @@
       "date": "2026-12-26",
       "time": "13:23",
       "conflict_id": "ukraine-war",
-      "score": 78.4
-    },
-    {
-      "id": "2026-12-26-10b0c392",
-      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": "Ukraine",
-      "category": "geopolitics",
-      "date": "2026-12-26",
-      "time": "13:05",
-      "conflict_id": "ukraine-war",
-      "score": 71.0
+      "score": 70.4
     },
     {
       "id": "2026-12-26-7d4a19c9",
@@ -60,46 +60,32 @@
       "score": 67.4
     },
     {
-      "id": "2026-12-26-05be9ed2",
-      "headline": "What’s happening along the Sudan-Ethiopia border?",
-      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "id": "2026-12-26-4f5c51f4",
+      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "region": "MENA",
-      "country": null,
+      "country": "Israel",
       "category": "geopolitics",
       "date": "2026-12-26",
-      "time": "09:48",
-      "conflict_id": "sudan-civil-war",
-      "score": 51.4
+      "time": "19:03",
+      "conflict_id": "israel-hamas",
+      "score": 55.0
     },
     {
-      "id": "2026-12-26-c2237527",
-      "headline": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-      "summary": "Ethiopia denies involvement in the war as fighting continues near the al-Qallabat border crossing in eastern Sudan.",
+      "id": "2026-12-26-8cc0f141",
+      "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "region": "MENA",
-      "country": null,
-      "category": "geopolitics",
-      "date": "2026-12-26",
-      "time": "07:55",
-      "conflict_id": "sudan-civil-war",
-      "score": 51.4
-    },
-    {
-      "id": "2026-12-26-b1a30c63",
-      "headline": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "summary": "Finland's defence ministry said a plane was monitored over the Gulf of Finland near the southern city of Porvoo.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
       "region": "EU",
-      "country": "Finland",
+      "country": "North Korea",
       "category": "geopolitics",
       "date": "2026-12-26",
-      "time": "07:46",
-      "conflict_id": null,
-      "score": 45.0
+      "time": "18:44",
+      "conflict_id": "ukraine-war",
+      "score": 51.4
     },
     {
       "id": "2026-12-26-dad8ed3b",
@@ -111,7 +97,21 @@
       "country": "Finland",
       "category": "geopolitics",
       "date": "2026-12-26",
-      "time": "13:50",
+      "time": "16:48",
+      "conflict_id": null,
+      "score": 43.0
+    },
+    {
+      "id": "2026-12-26-0dc2511d",
+      "headline": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "region": "NA",
+      "country": "Trump",
+      "category": "geopolitics",
+      "date": "2026-12-26",
+      "time": "17:10",
       "conflict_id": null,
       "score": 43.0
     },
@@ -158,6 +158,20 @@
       "score": 40.0
     },
     {
+      "id": "2026-12-26-25c32736",
+      "headline": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "summary": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "region": "NA",
+      "country": "Latin America",
+      "category": "geopolitics",
+      "date": "2026-12-26",
+      "time": "16:39",
+      "conflict_id": null,
+      "score": 39.4
+    },
+    {
       "id": "2026-12-26-2e7ee71e",
       "headline": "Hezbollah supporters block Beirut airport road as protests resume",
       "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
@@ -172,18 +186,32 @@
       "score": 39.4
     },
     {
-      "id": "2026-12-26-1996eabe",
-      "headline": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "summary": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "region": "NA",
-      "country": "Trump",
+      "id": "2026-12-26-b6b12f5c",
+      "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "region": "EU",
+      "country": null,
+      "category": "politics",
+      "date": "2026-12-26",
+      "time": "18:27",
+      "conflict_id": null,
+      "score": 35.0
+    },
+    {
+      "id": "2026-12-26-245908b3",
+      "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "region": "SA",
+      "country": "Bangladesh",
       "category": "geopolitics",
       "date": "2026-12-26",
-      "time": "09:35",
+      "time": "16:14",
       "conflict_id": null,
-      "score": 39.4
+      "score": 35.0
     },
     {
       "id": "2026-12-26-06f3b46a",
@@ -200,18 +228,18 @@
       "score": 35.0
     },
     {
-      "id": "2026-12-26-8dfa1314",
-      "headline": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-      "summary": "The cost of the Iran war and renewed interest in joining the military have taxed the Pentagon’s budget and fueled Democrats’ accusations of mismanagement.",
-      "source": "Washington Post",
-      "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
+      "id": "2026-12-26-d74dff47",
+      "headline": "Christmas Saturday Special",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovski CEO Alexis Nasard, People Inc. Chief Business Editor and Investopedia Editor-in-Chief Caleb Silver, The New Yorker Staff Writer Gideon Lewis-Kraus,",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
       "region": "NA",
-      "country": "Pentagon",
+      "country": "America",
       "category": "geopolitics",
       "date": "2026-12-26",
-      "time": "11:00",
+      "time": "17:51",
       "conflict_id": null,
-      "score": 32.9
+      "score": 34.1
     },
     {
       "id": "2026-12-26-c09158b9",
@@ -266,6 +294,20 @@
       "category": "geopolitics",
       "date": "2026-12-26",
       "time": "11:35",
+      "conflict_id": null,
+      "score": 31.4
+    },
+    {
+      "id": "2026-12-26-79f88e5c",
+      "headline": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+      "summary": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "region": "SA",
+      "country": "Bangladesh",
+      "category": "politics",
+      "date": "2026-12-26",
+      "time": "10:25",
       "conflict_id": null,
       "score": 31.4
     },
@@ -438,6 +480,34 @@
       "score": 24.0
     },
     {
+      "id": "2026-12-26-775da993",
+      "headline": "Peruvians fight on Christmas Day to settle disputes",
+      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "region": "SA",
+      "country": "Peru",
+      "category": "business",
+      "date": "2026-12-26",
+      "time": "17:24",
+      "conflict_id": null,
+      "score": 23.4
+    },
+    {
+      "id": "2026-12-26-96ef584a",
+      "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "region": "MENA",
+      "country": "Iran",
+      "category": "geopolitics",
+      "date": "2026-12-26",
+      "time": "16:55",
+      "conflict_id": null,
+      "score": 23.4
+    },
+    {
       "id": "2026-12-26-7224a310",
       "headline": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
       "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
@@ -504,20 +574,6 @@
       "category": "politics",
       "date": "2026-12-26",
       "time": "11:30",
-      "conflict_id": null,
-      "score": 23.4
-    },
-    {
-      "id": "2026-12-26-79f88e5c",
-      "headline": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "summary": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "region": "SA",
-      "country": "Bangladesh",
-      "category": "politics",
-      "date": "2026-12-26",
-      "time": "10:25",
       "conflict_id": null,
       "score": 23.4
     },
@@ -592,20 +648,6 @@
       "score": 22.8
     },
     {
-      "id": "2026-12-26-375efa3e",
-      "headline": "Japan stock buybacks surpass dividends as Toyota leads surge",
-      "summary": "",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge",
-      "region": "APJ",
-      "country": "Japan",
-      "category": "business",
-      "date": "2026-12-26",
-      "time": "",
-      "conflict_id": null,
-      "score": 22.8
-    },
-    {
       "id": "2026-12-26-3d456c95",
       "headline": "Elections 2027: votes in over 40 countries to reshape international politics",
       "summary": "The 2027 electoral calendar will put established leaderships, embattled governments and rising new political forces to the test.",
@@ -634,34 +676,6 @@
       "score": 21.0
     },
     {
-      "id": "2026-12-26-d1bbdac2",
-      "headline": "The 'AI dollar' is crushing the euro. Could parity be next in 2027?",
-      "summary": "The euro has lost 9.1% against the dollar in 2026, its worst year since 2015, despite three ECB rate rises. Here is what banks expect for 2027.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027",
-      "region": "EU",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-26",
-      "time": "05:18",
-      "conflict_id": null,
-      "score": 21.0
-    },
-    {
-      "id": "2026-12-25-d0656b0e",
-      "headline": "Finland says downed object was probably a Russian cruise missile",
-      "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-      "region": "EU",
-      "country": "Finland",
-      "category": "geopolitics",
-      "date": "2026-12-25",
-      "time": "23:29",
-      "conflict_id": "ukraine-war",
-      "score": 70.4
-    },
-    {
       "id": "2026-12-25-6f1a5c8a",
       "headline": "Nato to bolster defences after suspected Russian missile shot down over Finland",
       "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,",
@@ -673,7 +687,7 @@
       "date": "2026-12-25",
       "time": "22:54",
       "conflict_id": null,
-      "score": 57.0
+      "score": 56.0
     },
     {
       "id": "2026-12-25-8ba8f956",
@@ -690,20 +704,6 @@
       "score": 43.0
     },
     {
-      "id": "2026-12-25-0dc2511d",
-      "headline": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "region": "NA",
-      "country": "Trump",
-      "category": "geopolitics",
-      "date": "2026-12-25",
-      "time": "14:55",
-      "conflict_id": null,
-      "score": 43.0
-    },
-    {
       "id": "2026-12-25-345f3518",
       "headline": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
       "summary": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
@@ -716,20 +716,6 @@
       "time": "20:18",
       "conflict_id": null,
       "score": 41.2
-    },
-    {
-      "id": "2026-12-25-d70f8170",
-      "headline": "The NeeDoh-Obsessed Are Swarming Children’s Hospital Gift Shops",
-      "summary": "One shop manager said the hunt for the hugely popular squishy toys on her shelves was “unlike anything I’ve ever experienced.”",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/us/needoh-squishy-toys-hospital-gift-shops.html",
-      "region": "NA",
-      "country": null,
-      "category": "geopolitics",
-      "date": "2026-12-25",
-      "time": "10:01",
-      "conflict_id": null,
-      "score": 33.2
     },
     {
       "id": "2026-12-25-58332b9b",
@@ -816,6 +802,20 @@
       "score": 24.0
     },
     {
+      "id": "2026-12-24-e45adc2a",
+      "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "region": "EU",
+      "country": null,
+      "category": "geopolitics",
+      "date": "2026-12-24",
+      "time": "19:53",
+      "conflict_id": null,
+      "score": 43.0
+    },
+    {
       "id": "2026-12-24-8f62c2d2",
       "headline": "Belgium's king uses Christmas message to call for end to political crisis",
       "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
@@ -858,20 +858,6 @@
       "score": 33.2
     },
     {
-      "id": "2026-12-24-3dfefd4f",
-      "headline": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
-      "summary": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
-      "source": "New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
-      "region": "NA",
-      "country": "Pentagon",
-      "category": "geopolitics",
-      "date": "2026-12-24",
-      "time": "15:31",
-      "conflict_id": null,
-      "score": 33.2
-    },
-    {
       "id": "2026-12-24-f31740f4",
       "headline": "Trump will sign chip export bill, but may seek to limit its reach",
       "summary": "President Donald Trump had sharply criticized the bill earlier in the week.",
@@ -900,20 +886,6 @@
       "score": 32.0
     },
     {
-      "id": "2026-12-24-3f74c3f1",
-      "headline": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "region": "EU",
-      "country": null,
-      "category": "business",
-      "date": "2026-12-24",
-      "time": "14:22",
-      "conflict_id": null,
-      "score": 27.0
-    },
-    {
       "id": "2026-12-24-fa49ebae",
       "headline": "‘#NotDeadYet’: Ben Sasse responds to Trump’s graveyard post",
       "summary": "The former Republican senator from Nebraska said he was “sorry to disappoint.”",
@@ -928,30 +900,30 @@
       "score": 24.9
     },
     {
-      "id": "2026-12-24-93fd81ab",
-      "headline": "Democratic senators demand records on Red Cross headquarters sale",
-      "summary": "Sens. Richard Blumenthal (D-Connecticut) and Adam Schiff (D-California) questioned the “sudden, secretive, and unprecedented nature” of the transaction.",
-      "source": "Washington Post",
-      "url": "https://www.washingtonpost.com/politics/2026/12/24/democratic-senators-demand-records-red-cross-headquarters-sale/",
-      "region": "EU",
-      "country": "NATO",
-      "category": "politics",
-      "date": "2026-12-24",
-      "time": "19:30",
+      "id": "2026-12-23-150c3462",
+      "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency sai",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "region": "NA",
+      "country": "Washington",
+      "category": "geopolitics",
+      "date": "2026-12-23",
+      "time": "17:14",
       "conflict_id": null,
-      "score": 24.9
+      "score": 40.0
     },
     {
-      "id": "2026-12-23-8ea00efa",
-      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "id": "2026-12-23-974abc90",
+      "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "region": "MENA",
-      "country": null,
-      "category": "politics",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "region": "NA",
+      "country": "Israel",
+      "category": "geopolitics",
       "date": "2026-12-23",
-      "time": "16:56",
+      "time": "15:26",
       "conflict_id": null,
       "score": 35.0
     },
@@ -1023,7 +995,7 @@
       "date": "2026-12-22",
       "time": "20:04",
       "conflict_id": "ukraine-war",
-      "score": 55.0
+      "score": 47.0
     },
     {
       "id": "2026-12-22-216edc25",
